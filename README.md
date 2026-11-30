@@ -1,4 +1,4 @@
-[![Store - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/150-gs-store)
+[![Store - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/store/main/docs/banner.png)](https://moddingcommunity.com/a/150-gs-store)
 
 Godot 4.7+ addon for a catalogue and checkout of cosmetics, passes and bundles: prices, entitlements a dedicated server can check, and purchase intents handed to the TMC backbone. It never handles payment details. Part of the [GameSpice](https://github.com/gamespice-platform) addon family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
