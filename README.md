@@ -6,10 +6,27 @@ This is a GameSpice addon, MIT licensed and built with Claude Code. `examples/st
 
 A catalogue is plain data. A player's entitlements are one small Dictionary (`owned`). Checkout turns a cart into a purchase intent: a priced, expiring, deterministic document the backbone settles. The game never sees a card number, and any request carrying one is refused.
 
-## Install
+## What it does
+
+| Feature | State |
+| --- | --- |
+| Catalogue of cosmetics, passes and bundles with prices | Works |
+| Cart and purchase intents handed to the TMC backbone (`GSStoreIntent`) | Works |
+| Entitlements a dedicated server can check | Works |
+| Sales, timed items (`duration`) and `requires` | Works |
+| Refunds | Works |
+| Cart line limit and intent expiry (`max_cart_lines`, `intent_ttl_seconds`) | Works |
+| Handling payment details | Not provided, by design |
+
+## Install / Getting started
 
 1. Copy `addons/gs_store/` and `addons/gs_core/` into your project.
 2. Enable gs-store in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/store
+cp -r store/addons/gs_store your-project/addons/   # then enable the plugin; copy gs_core too
+```
 
 ## Quick start
 
